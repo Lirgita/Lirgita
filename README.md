@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Lirgita
 
-<!--
-**Lirgita/Lirgita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | Polytechnic University of Tirana**
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a third-year Computer Engineering student at the 
+Polytechnic University of Tirana, interested in software 
+development, database systems, and building practical 
+technology solutions.
+
+I am continuously expanding my technical knowledge 
+through academic and personal projects.
+
+## Featured Projects
+
+| Project | Repository |
+|---|---|
+| Smart Energy System | [View Project](https://github.com/Lirgita/SmartEnergySystem) |
+| Parking Management System | [View Project](https://github.com/Lirgita/Parking) |
+| Hospital Management System | [View Project](https://github.com/Lirgita/Hospital) |
+| School Management System | [View Project](https://github.com/Lirgita/school-managment) |
+| To-Do List Application | [View Project](https://github.com/Lirgita/ToDoList) |
+
+## Education
+
+**Bachelor's Degree in Computer Engineering (In Progress)**
+
+Polytechnic University of Tirana, Albania
+
+## Connect With Me
+
+[GitHub](https://github.com/Lirgita)
